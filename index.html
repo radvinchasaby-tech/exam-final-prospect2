@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Prospect 2 Final Exam</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h1>Prospect 2 Final Exam</h1>
+
+<div id="timer">60:00</div>
+
+</div>
+
+<input
+type="text"
+id="studentName"
+placeholder="Student Name"
+>
+
+<hr>
+
+<h2>Vocabulary</h2>
+
+<div class="question">
+
+<p>1. Playing football is a ...</p>
+
+<label><input type="radio" name="q1" value="a"> nationality</label>
+
+<label><input type="radio" name="q1" value="b"> hobby</label>
+
+<label><input type="radio" name="q1" value="c"> season</label>
+
+</div>
+
+<div class="question">
+
+<p>2. Tehran is a ...</p>
+
+<label><input type="radio" name="q2" value="a"> city</label>
+
+<label><input type="radio" name="q2" value="b"> hobby</label>
+
+<label><input type="radio" name="q2" value="c"> village</label>
+
+</div>
+
+<hr>
+
+<h2>Grammar</h2>
+
+<p>3. Correct:</p>
+
+<p>He can plays football.</p>
+
+<textarea id="g1"></textarea>
+
+<p>4. Correct:</p>
+
+<p>What does Ali does on Fridays?</p>
+
+<textarea id="g2"></textarea>
+
+<hr>
+
+<h2>Reading</h2>
+
+<div class="reading">
+
+Sara is fourteen years old.
+She lives in Ahvaz.
+She likes reading books and listening to music.
+She can play the piano but she can't swim.
+
+</div>
+
+<p>5. How old is Sara?</p>
+
+<textarea id="r1"></textarea>
+
+<p>6. Where does she live?</p>
+
+<textarea id="r2"></textarea>
+
+<hr>
+
+<h2>Writing</h2>
+
+<p>Write 8-10 sentences about yourself.</p>
+
+<textarea
+id="writing"
+rows="10"
+></textarea>
+
+<br><br>
+
+<button onclick="submitExam()">
+Submit Exam
+</button>
+
+<div id="report"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
